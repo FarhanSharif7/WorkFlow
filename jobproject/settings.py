@@ -150,10 +150,8 @@ STATICFILES_DIRS = [
     BASE_DIR / "jobproject/static/",
 ]
 
-GOOGLE_REDIRECT_URI = "http://localhost:8000/accounts/oauth/callback/"
+import os
 
-
+GOOGLE_REDIRECT_URI = os.getenv("GOOGLE_REDIRECT_URI")
 ***REMOVED***
-    "154022940798-en0g0ajsvv2gqh5edsqbus11bk4aptjh.apps.googleusercontent.com"
-)
 ***REMOVED***
