@@ -152,9 +152,16 @@ STATICFILES_DIRS = [
 
 import os
 
-GOOGLE_REDIRECT_URI = os.getenv("GOOGLE_REDIRECT_URI")
+GOOGLE_REDIRECT_URI = os.getenv(
+    "GOOGLE_REDIRECT_URI", "http://localhost:8000/accounts/oauth/callback/"
+)
 ***REMOVED***
+    "***REMOVED***
+    "154022940798-en0g0ajsvv2gqh5edsqbus11bk4aptjh.apps.googleusercontent.com",
+)
 ***REMOVED***
+    "***REMOVED***
+)
 ***REMOVED***
     "***REMOVED***
 )
